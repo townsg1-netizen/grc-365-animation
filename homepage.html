@@ -64,6 +64,32 @@
 	} .artist-text {
 		margin-bottom: 10px;
 		text-align: left;
+	}
+	.carousel {
+		margin: 100px auto;
+		width: 90%;
+		border: 5px solid black;
+		display: flex;
+		overflow-x: auto;
+	} 
+	.group {
+		display: flex;
+		align-items: center;
+		justify-content: center; 
+		gap: 1em;
+		animation: spin 8s infinite linear;
+		
+	}
+	.card {
+		flex: 0 0 5em;
+		height: 350px;
+		padding: 1em;
+		background: gray;
+		font: italic 24pt/2.3em Raleway, sans-serif;
+		border-radius: .2em;
+		text-align: center;
+		align-content: center;
+	}
 	@keyframes float {
 		0% {
 			transform: tanslateY(0px);
@@ -71,6 +97,10 @@
 			transform: tanslateY(-10px);
 		100% {
 			transform: tanslateY(0px); 
+	}
+			@keyframes spin {
+				from {translate: 0;}
+				to {translate: -100%}
 	}
 	</style>
 </head>
@@ -90,6 +120,15 @@
 			<li>CONTACT</li>
         </ul>
 </div>
+
+	<div class="carousel">
+	  <div class="card">1</div>
+	  <div class="card">2</div>
+	  <div class="card">3</div>
+	  <div class="card">4</div>
+	  <div class="card">5</div>
+	  <div class="card">6</div>
+	</div>
 	
 	<div class="artistphoto">
 		<img class="floating-img" src="artistphoto.jpg" alt="Gabby Towns - Las Vegas Photographer and Printmaker"/>
