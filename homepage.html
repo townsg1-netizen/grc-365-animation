@@ -66,7 +66,7 @@
 	}
 	.carousel {
 		margin: 100px auto;
-		width: 90%;
+		width: 100%;
 		border: 5px solid black;
 		display: flex;
 		overflow-x: auto;
@@ -79,11 +79,11 @@
 		align-items: center;
 		justify-content: center; 
 		gap: 1em;
-		animation: spin 8s infinite linear;
-		
+		animation: spin 5s infinite linear;
+		padding-right: 1em;
 	}
 	.card {
-		flex: 0 0 5em;
+		flex: 0 0 8em;
 		height: 7em;
 		padding: 1em;
 		background: gray;
@@ -93,7 +93,7 @@
 		align-content: center;
 	}
 			@keyframes spin {
-				from {translate: 0;}
+				from {translate: 0%;}
 				to {translate: -100%}
 	}
 	</style>
@@ -116,6 +116,7 @@
 </div>
 
 	<div class="carousel">
+		<div class="group">
 	  <div class="card">1</div>
 	  <div class="card">2</div>
 	  <div class="card">3</div>
@@ -129,7 +130,21 @@
 	  <div class="card">11</div>
 	  <div class="card">12</div>
 	</div>
-	
+	<div aria-hidden class="group">
+	  <div class="card">1</div>
+	  <div class="card">2</div>
+	  <div class="card">3</div>
+	  <div class="card">4</div>
+	  <div class="card">5</div>
+	  <div class="card">6</div>
+	  <div class="card">7</div>
+	  <div class="card">8</div>
+	  <div class="card">9</div>
+	  <div class="card">10</div>
+	  <div class="card">11</div>
+	  <div class="card">12</div>
+	</div>
+	</div>
 	<div class="artistphoto">
 		<img class="floating-img" src="artistphoto.jpg" alt="Gabby Towns - Las Vegas Photographer and Printmaker"/>
 		<div class="artist-text">
