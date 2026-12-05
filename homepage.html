@@ -38,15 +38,52 @@
     } a {
         text-decoration: none;
     } li:hover, a li:hover {
-        background: #FCF8F0;
+        background: #FCF8F0
+	} .contact-text {
+		margin-bottom: 10px;
+		text-align: right;
+	} .contact-text h2,
+	  .contact-text p {
+	 text-align: right;
+	} h2 {
+		font: italic 100pt/.1em HV Regular, serif;
+		text-align: left;
+		margin: 0x;
+	} p {
+		font: 35pt/3em Raleway, sans-serif;
+		text-align: left;
+		margin: -80px 0 0 0;
+	} .floating-img {
+		border-radius: 500px;
+		margin: 10px 24px 24px 0px;
+		width: 600px;
+		padding-left: 60px;
+		padding-top: 30px;
+	} .artistphoto {
+		display: flex;
+		align-items: flex-end;
+	} .artist-text {
+		margin-bottom: 10px;
+		text-align: left;
+	} .animated-photo {
+		animation: float 3s ease-in-out infinite;
+	@keyframes float {
+		0% {
+			transform: tanslateY(0px);
+		50% {
+			transform: tanslateY(-10px);
+		100% {
+			transform: tanslateY(0px); 
+	}
 	</style>
 </head>
 
 <body>
- <div id="page">
+<div id="page">
 <div>
 	<img id="banner" src="homepagebanner.jpg" alt="Homepage Title Banner"/>
 </div>
+	
 <div>
         <ul class="horizontal-list">
 		    <li>HOME</li>
@@ -56,6 +93,15 @@
 			<li>CONTACT</li>
         </ul>
 </div>
+	
+	<div class="artistphoto">
+		<img class="floating-img" src="artistphoto.jpg" />
+		<div class="artist-text">
+		<h2>About the Artist</h2>
+		<p>LEARN MORE HERE</p>
+		</div>
+	</div>
+	 
 	</div>
 </body>
 </html>
