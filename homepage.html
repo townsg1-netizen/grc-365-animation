@@ -111,6 +111,43 @@
 	.page-link: hover {
 		color: #9BA175;
 	}
+	.menu-row {
+		display: flex;
+		justify-content: center;
+		gap: 24px;
+		padding: 20px;
+	}
+	.menu-card {
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		width: 240px;
+		heigh: 280px;
+		padding: 24px;
+		background-color: #f3efe6;
+		border-radius: 32px;
+		text-decoration: none;
+		color: #222222;
+		transition: transform 0.25s ease, background-color 0.25s ease;
+	}
+	.menu-card:hover {
+		transform: translateY(-6px);
+		background-color: #e8e1d3;
+	}
+	.circle-img {
+		width: 120px;
+		height: 120px;
+		border-radius: 50%;
+		object-fit: cover;
+		align-self: center;
+		margin-top: 16px;
+	}
+	.card-label {
+		align-self: felx-start;
+		font-size: 16px;
+		font-weight: 600;
+		letter-spacing: 0.05em;
+	}
 	</style>
 </head>
 
@@ -168,8 +205,19 @@
 		</div>
 	</div>
 	
-<div class="CTAoptions">
-	
+<div class="menu-rows">
+	<a href="page1.html" class="menu-card">
+	 <img src="portfolio.jpg" alt="Portfolio Preview" class="circle-img">
+	 <span class="card-label">BUTTON $rarr;</span>
+	</a>
+	<a href="page2.html" class="menu-card">
+	 <img src="resources.jpg" alt="Resources Preview" class="circle-img">
+	 <span class="card-label">BUTTON $rarr;</span>
+	</a>
+	<a href="page3.html" class="menu-card">
+	 <img src="contact.jpg" alt="Contact Preview" class="circle-img">
+	 <span class="card-label">BUTTON $rarr;</span>
+	</a>
 	
 	</div>
 	 
